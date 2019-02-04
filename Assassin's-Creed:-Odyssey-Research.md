@@ -1,6 +1,3 @@
-# Assassin's Creed: Odyssey
-Research by theawesomecoder61.
-
 ### How to interpret this documentation
 - Forgive me if this documentation is confusing. This is my first time doing this.
 - If a struct has been spelt out, it will not be repeated. Use the links to jump to that struct.
