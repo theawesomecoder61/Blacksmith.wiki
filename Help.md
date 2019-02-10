@@ -8,6 +8,8 @@
 * `E` - Move Down
 * `Left Arrow` - Rotate Left
 * `Right Arrow` - Rotate Right
+* `Up Arrow` - Rotate Up
+* `Down Arrow` - Rotate Down
 
 # FAQ
 ## The model/texture will not show?
