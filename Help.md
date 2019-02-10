@@ -6,6 +6,7 @@
 * `D` - Move Right
 * `Q` - Move Up
 * `E` - Move Down
+* `R` - Reset Camera
 * `Left Arrow` - Rotate Left
 * `Right Arrow` - Rotate Right
 * `Up Arrow` - Rotate Up
