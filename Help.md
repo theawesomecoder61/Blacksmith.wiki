@@ -1,16 +1,16 @@
 # Controls
 ## 3D Viewer
-* `W` - Move Forward
-* `S` - Move Backward
-* `A` - Move Left
-* `D` - Move Right
-* `Q` - Move Up
-* `E` - Move Down
-* `R` - Reset Camera
-* `Left Arrow` - Rotate Left
-* `Right Arrow` - Rotate Right
-* `Up Arrow` - Rotate Up
-* `Down Arrow` - Rotate Down
+* `Shift + W` - Move Forward
+* `Shift + S` - Move Backward
+* `Shift + A` - Move Left
+* `Shift + D` - Move Right
+* `Shift + Q` - Move Up
+* `Shift + E` - Move Down
+* `Shift + R` - Reset Camera
+* `Shift + Left Arrow` - Rotate Left
+* `Shift + Right Arrow` - Rotate Right
+* `Shift + Up Arrow` - Rotate Up
+* `Shift + Down Arrow` - Rotate Down
 
 # FAQ
 ## The model/texture will not show?
