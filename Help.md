@@ -25,4 +25,4 @@ Blacksmith does several actions while you wait. It does these actions:
 6. This new file is read again and is read through to look for supported types
 7. The chunks of supported types are dealt with (i.e. the texture chunk is extracted and written as .dds)
 ## Can I contribute?
-Of course! Send me a message on either Xentax or submit a pull request.
+Of course! Send me a message on Xentax or submit a pull request.
