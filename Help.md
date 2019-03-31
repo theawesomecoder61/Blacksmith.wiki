@@ -8,10 +8,10 @@ _**The cursor must be over the 3D Viewer in order for any inputs to be recognize
 * `Q` - Move Up
 * `E` - Move Down
 * `R` - Reset Camera
-* `Left Arrow` - Rotate Left
-* `Right Arrow` - Rotate Right
 * `Up Arrow` - Rotate Up
 * `Down Arrow` - Rotate Down
+* `Left Arrow` - Rotate Left
+* `Right Arrow` - Rotate Right
 
 # FAQ
 ## The model/texture will not show?
