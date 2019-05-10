@@ -60,6 +60,9 @@ The 3D Viewer is where `Meshes` (3D models) are displayed.
 | Faces | Displays the total number of faces/triangles |
 | Meshes | Displays the number of meshes |
 
+### Controls
+Controls are found by clicking on "Controls Help" on the toolbar. To rotate the model, left-click and drag left and right within the 3D Viewer. Your cursor will be bound within the 3D Viewer as long as you hold the left mouse button.
+
 ### Image Viewer
 
 ![3D Viewer Toolbar](http://68.205.119.5/bs/icons/image-viewer.png)
@@ -106,7 +109,7 @@ Blacksmith has a comprehensive Find feature, helpful when browsing in tens of th
 |------|-------------|
 | Forge to search in | An active list of *expanded* `forge` files is kept here. Select a `forge` file to search within its entries. |
 | Query | Your search query. The dropdown tells Blacksmith how to search. The dropdown has "case-sensitive" and "case-insensitive" variants of each entry: "Partial/Whole" (supports partial or whole names), "Regex" (Regular Expression), and "Wildcard". |
-| Filter By | A list of certain data types to search by. A query is unneeded in order for this option to work. |
+| Filter By | A list of certain types (such as `LOD Selector`, `Mesh`, and `Texture Set`) to filter. A query is unneeded in order for this option to work. |
 
 ### How to access
 Click the *Find* item from the top menu.
@@ -161,7 +164,7 @@ These icons come from the Microsoft Visual Studio 2017 Image Library and are use
 | ![World](http://68.205.119.5/bs/icons/world.png) | World |
 
 ## So you have made it
-There was quite a lot of information presented above. You can always refer to by selecting *Menu > Documentation*. Not every aspect of Blacksmith was mentioned here, the documentation would drone on even more.
+There was quite a lot of information presented above. You can always refer to by selecting *Menu > Documentation*. Not every aspect of Blacksmith was mentioned here. If that happened, the documentation would drone on even more.
 
 So I will leave that up to you to discover the other features. Contact me if you have questions or errors/issues.
 
