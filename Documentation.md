@@ -130,6 +130,8 @@ Hold either *Shift* key, click multiple entries, and click *Extract Selected*.
 ## Icon Glossary
 This list will update as new versions add or remove icons. These are current as of Version 1.7.
 
+These icons come from the Microsoft Visual Studio 2017 Image Library and are used throughout Blacksmith.
+
 | Icon | Type |
 |------|------|
 | ![Animation](http://68.205.119.5/bs/icons/animation.png) | Animation |
