@@ -1,4 +1,5 @@
 
+
 ## Introduction
 *If you are familiar with MichaelDarkAngel's ARchive_neXt*, you should be familiar with the usage of Blacksmith.
 
@@ -11,6 +12,7 @@
 | [Left Panel](#left-panel) |
 | [Right Panel](#right-panel) |
 | [Saving and Converting](#saving-and-converting) |
+| [Settings](#settings) |
 | [Find](#find) |
 | [Soundpack Browser](#soundpack-browser) |
 | [Icon Glossary](#icon-glossary) |
@@ -100,6 +102,36 @@ One of Blacksmith's goals is to convert supported files (`Meshes` and `Texture M
 
 The presented options will change based on which entry type you selected (`Mesh` or `Texture Map`).
 
+## Settings
+### Game Paths
+| Item | Description |
+|------|-------------|
+| Assassin's Creed: Odyssey | The path to Assassin's Creed: Odyssey |
+| Assassin's Creed: Origins | The path to Assassin's Creed: Origins |
+| Steep | The path to Steep |
+
+### Temporary Files
+| Item | Description |
+|------|-------------|
+| Temporary File Path | The path where Blacksmith reads and writes to **(DO NOT SET THIS TO A GAME PATH)**
+| Delete Temporary Files upon Closing | If enabled, Blacksmith will delete all files in the Temporary File Path upon exiting |
+
+### 3D Viewer
+| Item | Description |
+|------|-------------|
+| Render Mode | How 3D geometry will be visualized - solid, wireframe, points (point cloud) |
+| Point Size | *Effective only if Render Mode is set to "Points"* Adjusts the size of points |
+| Mouse Sensitivity | Adjusts the responsiveness (or speed) of left-click dragging within the 3D Viewer |
+| Background Color | Sets the background color of the 3D Viewer |
+
+### Miscellaneous
+| Item | Description |
+|------|-------------|
+| [Filelist](#filelists) Separator | Changes the character to separate values in a [filelist](#filelists) |
+| Hide Popups | Hides popup messages of a certain type - success, failure, success & failure, none |
+| Automatically fix normal maps | Fixes normal maps upon saving/converting |
+| Remember Last Find Query | If enabled, the last used Find query will be saved |
+
 ## Find
 Blacksmith has a comprehensive Find feature, helpful when browsing in tens of thousands of entries.
 
@@ -109,7 +141,7 @@ Blacksmith has a comprehensive Find feature, helpful when browsing in tens of th
 |------|-------------|
 | Forge to search in | An active list of *expanded* `forge` files is kept here. Select a `forge` file to search within its entries. |
 | Query | Your search query. The dropdown tells Blacksmith how to search. The dropdown has "case-sensitive" and "case-insensitive" variants of each entry: "Partial/Whole" (supports partial or whole names), "Regex" (Regular Expression), and "Wildcard". |
-| Filter By | A list of certain types (such as `LOD Selector`, `Mesh`, and `Texture Set`) to filter. A query is unneeded in order for this option to work. |
+| Filter By | A list of certain types (such as `LOD Selector`, `Mesh`, and `Texture Set`) to filter. *A query is unneeded in order for this option to work.* |
 
 ### How to access
 Click the *Find* item from the top menu.
@@ -131,7 +163,7 @@ Click an entry and click *Extract Selected*.
 Hold either *Shift* key, click multiple entries, and click *Extract Selected*.
  
 ## Icon Glossary
-This list will update as new versions add or remove icons. These are current as of Version 1.7.
+This list will update as new versions add or remove icons. These are current as of Version 1.7. *Only select Resource Identifiers will have icons.*
 
 These icons come from the Microsoft Visual Studio 2017 Image Library and are used throughout Blacksmith.
 
@@ -166,13 +198,13 @@ These icons come from the Microsoft Visual Studio 2017 Image Library and are use
 ## So you have made it
 There was quite a lot of information presented above. You can always refer to by selecting *Menu > Documentation*. Not every aspect of Blacksmith was mentioned here. If that happened, the documentation would drone on even more.
 
-So I will leave that up to you to discover the other features. Contact me if you have questions or errors/issues.
+So I will leave that up to you to discover the other features. Contact me (preferably on Discord, tag me if you do) if you have questions or errors/issues.
 
 **Thanks for reading!**
 
 ## FAQ
-### I do not know what `forge`, `Mesh`, `Texture Map`, or `Texture Set` are.
-Do not worry. The knowledge of each of these types is not essential to use Blacksmith, but helps. `forge` is an archive file (conceptually similar to a zip, rar, or tar file), but can only be read by the games and Blacksmith. `Mesh` is a 3D model. `Texture Map` is a file that provides information about a texture and texture data. `Texture Sets` contain references to `Texture Maps` and are referred by `Materials`.
+### What are `forge`, `Mesh`, `Texture Map`, and `Texture Set`?
+The knowledge of each of these types is not essential to the usage of Blacksmith, but it helps. `forge` is an archive file (conceptually similar to a zip, rar, or tar file), but can only be read by the games and Blacksmith. `Mesh` is a 3D model. `Texture Map` is a file that provides information about a texture and image data. `Texture Sets` are lists of texture references.
 
 ### I do not own every game. Where can I get them?
-There is no need since Blacksmith works with one, two, or three games. **BLACKSMITH DOES NOT CONDONE PIRACY.** Purchase games on Steam or from Ubisoft's store/Uplay.
+There is no need since Blacksmith works with one, two, or three games. **BLACKSMITH DOES NOT CONDONE PIRACY.** Purchase games on Steam or on the Uplay/Ubisoft store.
