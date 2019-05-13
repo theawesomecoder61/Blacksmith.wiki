@@ -8,12 +8,14 @@ If you are not, this documentation will provide all the foreknowledge you need. 
 *Sure, this documentation is lengthy, but it is certainly comprehensive.* **Wait, it has pictures! :)**
 
 ## Blacksmith
-You probably stumbled across Blacksmith on Xentax or on GitHub. Welcome! Blacksmith is a tool for Windows that views, extracts, and converts 3D models, textures, and sounds from three particular games. These are the games that Blacksmith supports:
+You probably stumbled across Blacksmith on Xentax or on GitHub. Welcome!
+
+Blacksmith is a tool for Windows that views, extracts, and converts 3D models, textures, and sounds from three particular games. These are the games that Blacksmith supports:
 - Assassin's Creed: Odyssey
 - Assassin's Creed: Origins
 - Steep
 
-The tool is under active development and features are not 100% perfect (meaning that you may run into an issue or incompatibility). That is alright. Keep on trucking if this happens to you!
+The tool is under active development and features do not work perfectly (you may run into an issue or incompatibility). That is alright. Keep on trucking if this happens to you! 🚚
 
 | Table of Contents |
 |-------------------|
