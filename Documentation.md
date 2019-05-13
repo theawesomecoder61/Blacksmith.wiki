@@ -253,3 +253,6 @@ The knowledge of each of these types is not essential to the usage of Blacksmith
 
 ### I do not own every game. Where can I get them?
 There is no need since Blacksmith works with one, two, or three games. **BLACKSMITH DOES NOT CONDONE PIRACY.** Purchase games on Steam or on the Uplay/Ubisoft store.
+
+### Which version of OpenGL does Blacksmith use?
+On my computer, 4.6.
