@@ -1,11 +1,19 @@
 
 
 ## Introduction
-*If you are familiar with MichaelDarkAngel's ARchive_neXt*, you should be familiar with the usage of Blacksmith.
+If you are familiar with MichaelDarkAngel's ARchive_neXt, you should be familiar with the usage of Blacksmith.
 
-*If you are not*, this documentation will provide all the foreknowledge you need. There are some components to the interface that you should become familiar with. 
+If you are not, this documentation will provide all the foreknowledge you need. There are some components of the program that you should become familiar with. 
 
-*Sure, this documentation is lengthy, but it is certainly in-depth.* **However, it has pictures! :)**
+*Sure, this documentation is lengthy, but it is certainly comprehensive.* **Wait, it has pictures! :)**
+
+## Blacksmith
+You probably stumbled across Blacksmith on Xentax or on GitHub. Welcome! Blacksmith is a tool for Windows that views, extracts, and converts 3D models, textures, and sounds from three particular games. These are the games that Blacksmith supports:
+- Assassin's Creed: Odyssey
+- Assassin's Creed: Origins
+- Steep
+
+The tool is under active development and features are not 100% perfect (meaning that you may run into an issue or incompatibility). That is alright. Keep on trucking if this happens to you!
 
 | Table of Contents |
 |-------------------|
@@ -15,6 +23,7 @@
 | [Settings](#settings) |
 | [Find](#find) |
 | [Soundpack Browser](#soundpack-browser) |
+| [Resource Identifiers Viewer](#resource-identifiers-viewer) |
 | [Icon Glossary](#icon-glossary) |
 | [FAQ](#faq) |
 
@@ -38,10 +47,46 @@ If while browsing you come across these icons, Blacksmith can preview and conver
 | ![Texture Map](http://68.205.119.5/bs/icons/texture_map.png) | `Texture Map` (Texture) | Image Viewer |
 | ![Texture Set](http://68.205.119.5/bs/icons/texture_set.png) | `Texture Set` | Text Viewer |
 
-If you click on `Mesh`, `Texture Map`, or `Texture Set`, Blacksmith will extract, interpret, and display the data in the respective viewer. Do not fret if Blacksmith does not show anything or yields an error. Report the error to me on Xentax in a PM or Discord.
+If you click on `Mesh`, `Texture Map`, or `Texture Set`, Blacksmith will extract, interpret, and display the data in the respective viewer. Do not fret if Blacksmith does not show anything or yields an error. Report the error to me on Discord (tag me please).
+
+### Context Menu
+A *context menu* is a menu that appears after you right-click an element. Guess what? The same occurs in Blacksmith.
+
+The context menu in the Left Panel provides you with several actions. The presented actions depend on the entry you right-clicked - primarily its type.
+
+#### Ever-present
+These actions are always present regardless of the entry's type.
+
+| Item | Description |
+|------|-------------|
+| Copy Name to Clipboard | No explanation needed |
+| Show File in Explorer | A Windows Explorer window will appear with the *file selected* in the Temporary File Path. If the file has not been extracted, Windows Explorer will display the Temporary File Path with *no file selected*. |
+
+#### `forge` Entry
+
+| Item | Description |
+|------|-------------|
+| Create [filelist](#filelists) | Creates a [filelist](#filelists) and saves it to a file |
+| Extract All | Extracts all this `forge` file's entries as raw (compressed, uncombined) data |
+
+#### Datafile
+This menu will show if you right-clicked an entry that is not a `Model` or `Texture Map`.
+
+| Item | Description |
+|------|-------------|
+| Save Raw Data As | Saves the raw (compressed, uncombined) data of this entry |
+| Save Decompressed Data As | Saves the decompressed (combined) data of this entry |
+| Show Resource Identifiers Viewer | [Read here for more details](#resource-identifiers-viewer) |
+
+#### Model, Texture Map
+These two are grouped because they contain the same action.
+
+| Item | Description |
+|------|-------------|
+| Save As | [Read here for more details](#saving-and-converting) |
 
 ### Notes
-- Some `Texture Maps` make references to `Mipmaps` (meaning that the image data is held in another entry). Blacksmith acknowledges this and works in either situation.
+- It is common that `Texture Maps` make references to `Mipmaps` (meaning that the image data is held in another entry). Blacksmith acknowledges this and works in either situation.
 - Model scaling is an issue. Blacksmith attempts to fit the model into the 3D Viewer. It also tries to scale the model significantly when exporting to `obj`. If the model does not fit in the viewport of your preferred 3D suite, do not complain to me. Rescale it.
 
 ## Right Panel
@@ -79,7 +124,7 @@ Controls are found by clicking on "Controls Help" on the toolbar. To rotate the 
 If you could not guess what Text Viewer does, it displays text.
 
 ## Saving and Converting
-One of Blacksmith's goals is to convert supported files (`Meshes` and `Texture Maps`). It can also export sounds ([go here for information](#soundpack-browser)). Here are what formats Blacksmith can export and convert.
+One of Blacksmith's purposes is to save and convert supported files (`Meshes` and `Texture Maps`). It can also export sounds ([go here for information](#soundpack-browser)). Here are which formats Blacksmith can save and convert.
 
 | Type | Formats |
 |------|---------|
@@ -87,15 +132,12 @@ One of Blacksmith's goals is to convert supported files (`Meshes` and `Texture M
 | `pck` (Soundpack) | `ogg` |
 | `Texture Map` (Texture) | `dds`, `jpeg`, `png`, `tga`, `tiff` |
 
-### How to save/convert
- 1. Right-click an entry.
- 2. You have two options.
-	a. *Datafile*
-	1. *Save Raw Data As...* (saves the compressed and uncombined data)
-	2. *Save Decompressed Data As...* (saves the decompressed and combined data)
+### Before you begin churning out files
+I strongly suggest that you read (if you have not already) read the [Context Menu](#context-menu) section. It details every option in the context menu.
 
-	b. (dependent on which entry you click) *Model* or *Texture*
-	3. "Save As..." (brings up the [Save As... window](#save-as-window))
+### How to save and convert
+ 1. Right-click an *expanded* entry. If the entry is *collapsed*, it has not been read and extracted.
+ 2. Select an option. If needed, go to the [Context Menu](#context-menu) section for details of each action.
 
 ### Save As Window
 ![Save As window](http://68.205.119.5/bs/icons/save-as-texture.png)
@@ -162,6 +204,9 @@ Click an entry and click *Extract Selected*.
 #### Multiple Selection
 Hold either *Shift* key, click multiple entries, and click *Extract Selected*.
  
+## Resource Identifiers Viewer
+This is a tool that lists all located Resource Identifiers in an *expanded* (extracted) entry. It works with all entries, regardless of type.
+ 
 ## Icon Glossary
 This list will update as new versions add or remove icons. These are current as of Version 1.7. *Only select Resource Identifiers will have icons.*
 
@@ -196,7 +241,7 @@ These icons come from the Microsoft Visual Studio 2017 Image Library and are use
 | ![World](http://68.205.119.5/bs/icons/world.png) | World |
 
 ## So you have made it
-There was quite a lot of information presented above. You can always refer to by selecting *Menu > Documentation*. Not every aspect of Blacksmith was mentioned here. If that happened, the documentation would drone on even more.
+There was quite a lot of information presented above. You can always refer to this page by selecting *More > Documentation* from the top menu. Not every aspect of Blacksmith was mentioned here. If that happened, this documentation would drone on even more.
 
 So I will leave that up to you to discover the other features. Contact me (preferably on Discord, tag me if you do) if you have questions or errors/issues.
 
