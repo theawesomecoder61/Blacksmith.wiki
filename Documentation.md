@@ -1,7 +1,7 @@
 
 
 ## Introduction
-### NOTE: This documentation does not entirely reflect on features found in the latest version.
+### NOTE: This documentation does not entirely reflect features found in the latest version.
 If you are familiar with MichaelDarkAngel's ARchive_neXt, then you should be familiar with the usage of Blacksmith.
 
 If you are not, this documentation will provide all the foreknowledge you need. There are some components of the program that you should become familiar with. 
