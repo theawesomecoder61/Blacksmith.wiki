@@ -16,7 +16,7 @@ Blacksmith is a tool for Windows that views, extracts, and converts 3D models, t
 - Assassin's Creed: Origins
 - Steep
 
-The tool is under active development and features do not work perfectly (you may run into an issue or incompatibility). That is alright. Keep on trucking if this happens to you! 🚚
+The tool is under active development and features do not work perfectly (you may run into an issue or incompatibility). That is alright. Contact me ([details here](http://t-poses.com/bs/contact/)) if this happens.
 
 | Table of Contents |
 |-------------------|
@@ -255,7 +255,10 @@ So I will leave that up to you to discover the other features. Contact me (prefe
 The knowledge of each of these types is not essential to the usage of Blacksmith, but it helps. `forge` is an archive file (conceptually similar to a zip, rar, or tar file), but can only be read by the games and Blacksmith. `Mesh` is a 3D model. `Texture Map` is a file that provides information about a texture and image data. `Texture Sets` are lists of texture references.
 
 ### I do not own every game. Where can I get them?
-There is no need since Blacksmith works with one, two, or three games. **BLACKSMITH DOES NOT CONDONE PIRACY.** Purchase games on Steam or on the Uplay/Ubisoft store.
+There is no need since Blacksmith works with one, two, or three games. **I DO NOT CONDONE PIRACY.** Purchase games on Steam, Humble Bundle, or on the Uplay/Ubisoft store.
 
 ### Which version of OpenGL does Blacksmith use?
-On my computer, 4.6.
+At least for me, 4.6. It also depends on the OpenGL version listed on your graphic card's specifications.
+
+### Why so many errors?
+Blacksmith is under heavy active development. Things are prone to go wrong. [Contact me](http://t-poses.com/bs/contact/) about any problem. I respond within a few hours.
