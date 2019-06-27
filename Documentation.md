@@ -32,7 +32,7 @@ The tool is under active development and features do not work perfectly (you may
 
 
 ## Left Panel
-![Left Panel](http://68.205.119.5/bs/icons/left-panel.png) 
+![Left Panel](http://t-poses.com/static/icons/left-panel.png) 
 
 The left panel is the file tree/file browser. There will be the three games listed. Each root-level entry corresponds to a specific game. Contents of folders and `forge` files will display here, *similar to the Windows Explorer.*
 
@@ -46,9 +46,9 @@ If while browsing you come across these icons, Blacksmith can preview and conver
 
 | Icon | Type | Respective Viewer |
 |------|------| ----------------- |
-| ![Mesh](http://68.205.119.5/bs/icons/mesh.png) | `Mesh` (3D Model) | 3D & Text Viewers |
-| ![Texture Map](http://68.205.119.5/bs/icons/texture_map.png) | `Texture Map` (Texture) | Image Viewer |
-| ![Texture Set](http://68.205.119.5/bs/icons/texture_set.png) | `Texture Set` | Text Viewer |
+| ![Mesh](http://t-poses.com/static/icons/mesh.png) | `Mesh` (3D Model) | 3D & Text Viewers |
+| ![Texture Map](http://t-poses.com/static/icons/texture_map.png) | `Texture Map` (Texture) | Image Viewer |
+| ![Texture Set](http://t-poses.com/static/icons/texture_set.png) | `Texture Set` | Text Viewer |
 
 If you click on `Mesh`, `Texture Map`, or `Texture Set`, Blacksmith will extract, interpret, and display the data in the respective viewer. Do not fret if Blacksmith does not show anything or yields an error. Report the error to me on Discord (tag me please).
 
@@ -99,7 +99,7 @@ The three Viewers live here: 3D, Image, and Text.
 The 3D Viewer is where `Meshes` (3D models) are displayed.
 
 #### Toolbar
-![3D Viewer Toolbar](http://68.205.119.5/bs/icons/3d-viewer-toolbar.png)
+![3D Viewer Toolbar](http://t-poses.com/static/icons/3d-viewer-toolbar.png)
 
 | Item | Description |
 |------|-------------|
@@ -115,7 +115,7 @@ Controls are found by clicking on "Controls Help" on the toolbar. To rotate the 
 
 ### Image Viewer
 
-![3D Viewer Toolbar](http://68.205.119.5/bs/icons/image-viewer.png)
+![3D Viewer Toolbar](http://t-poses.com/static/icons/image-viewer.png)
 
 | Item | Description |
 |------|-------------|
@@ -143,7 +143,7 @@ I strongly suggest that you read (if you have not already) read the [Context Men
  2. Select an option. If needed, go to the [Context Menu](#context-menu) section for details of each action.
 
 ### Save As Window
-![Save As window](http://68.205.119.5/bs/icons/save-as-texture.png)
+![Save As window](http://t-poses.com/static/icons/save-as-texture.png)
 
 The presented options will change based on which entry type you selected (`Mesh` or `Texture Map`).
 
@@ -180,7 +180,7 @@ The presented options will change based on which entry type you selected (`Mesh`
 ## Find
 Blacksmith has a comprehensive Find feature, helpful when browsing in tens of thousands of entries.
 
-![3D Viewer Toolbar](http://68.205.119.5/bs/icons/find-dialog.png)
+![3D Viewer Toolbar](http://t-poses.com/static/icons/find-dialog.png)
 
 | Item | Description |
 |------|-------------|
@@ -193,7 +193,7 @@ Click the *Find* item from the top menu.
 
 ## Soundpack Browser
 Blacksmith has support for viewing the contents of a `pck` (soundpack) file. `pck` files are not located in `forge` files, rather in the *sounddata* folder (found on the root of each game).
-![Soundpack Browser](http://68.205.119.5/bs/icons/soundpack-browser.png)
+![Soundpack Browser](http://t-poses.com/static/icons/soundpack-browser.png)
 
 ### How to access
 1. Open the *sounddata* folder from any game.
@@ -217,31 +217,31 @@ These icons come from the Microsoft Visual Studio 2017 Image Library and are use
 
 | Icon | Type |
 |------|------|
-| ![Animation](http://68.205.119.5/bs/icons/animation.png) | Animation |
-| ![Build Table](http://68.205.119.5/bs/icons/build_table.png) | Build Table |
-| ![Cell Data Block](http://68.205.119.5/bs/icons/cell_data_block.png) | Cell Data Block |
-| ![Entity](http://68.205.119.5/bs/icons/entity.png) | Entity |
-| ![Entity Builder](http://68.205.119.5/bs/icons/entity_builder.png) | Entity Builder |
-| ![Entity Group](http://68.205.119.5/bs/icons/entity_group.png) | Entity Group |
-| ![Local Cube Map](http://68.205.119.5/bs/icons/local_cube_map.png) | Local Cube Map |
-| ![Localization Package](http://68.205.119.5/bs/icons/localization_package.png) | Localization Package |
-| ![LOD Selector](http://68.205.119.5/bs/icons/lod_selector.png) | LOD Selector |
-| ![Material](http://68.205.119.5/bs/icons/material.png) | Material |
-| ![Material Template](http://68.205.119.5/bs/icons/material_template.png) | Material Template, Compiled Material Template |
-| ![Mesh](http://68.205.119.5/bs/icons/mesh.png) | Mesh (3D Model) |
-| ![Mesh Shape](http://68.205.119.5/bs/icons/mesh_shape.png) | Mesh Shape |
-| ![Too long](http://68.205.119.5/bs/icons/mesh_shape_triangle_material_data.png) | Mesh Shape Triangle Material Data |
-| ![Mipmap](http://68.205.119.5/bs/icons/mipmap.png) | Mipmap |
-| ![Object Pack](http://68.205.119.5/bs/icons/object_pack.png) | Object Pack |
-| ![Procedural Entity](http://68.205.119.5/bs/icons/procedural_entity.png) | Procedural Entity |
-| ![Soundpack](http://68.205.119.5/bs/icons/pck.png) | Soundpack 
-| ![Terrain Node Data](http://68.205.119.5/bs/icons/terrain_node_data.png) | Terrain Node Data |
-| ![Texture Map](http://68.205.119.5/bs/icons/texture_map.png) | Texture Map (Texture) |
-| ![Texture Set](http://68.205.119.5/bs/icons/texture_set.png) | Texture Set |
-| ![Texture Set](http://68.205.119.5/bs/icons/theatre_cinematic.png) | Theatre Cinematic/Theater Cinematic |
-| ![Universe](http://68.205.119.5/bs/icons/universe.png) | Universe |
-| ![Water Mesh](http://68.205.119.5/bs/icons/water_mesh.png) | Water Mesh |
-| ![World](http://68.205.119.5/bs/icons/world.png) | World |
+| ![Animation](http://t-poses.com/static/icons/animation.png) | Animation |
+| ![Build Table](http://t-poses.com/static/icons/build_table.png) | Build Table |
+| ![Cell Data Block](http://t-poses.com/static/icons/cell_data_block.png) | Cell Data Block |
+| ![Entity](http://t-poses.com/static/icons/entity.png) | Entity |
+| ![Entity Builder](http://t-poses.com/static/icons/entity_builder.png) | Entity Builder |
+| ![Entity Group](http://t-poses.com/static/icons/entity_group.png) | Entity Group |
+| ![Local Cube Map](http://t-poses.com/static/icons/local_cube_map.png) | Local Cube Map |
+| ![Localization Package](http://t-poses.com/static/icons/localization_package.png) | Localization Package |
+| ![LOD Selector](http://t-poses.com/static/icons/lod_selector.png) | LOD Selector |
+| ![Material](http://t-poses.com/static/icons/material.png) | Material |
+| ![Material Template](http://t-poses.com/static/icons/material_template.png) | Material Template, Compiled Material Template |
+| ![Mesh](http://t-poses.com/static/icons/mesh.png) | Mesh (3D Model) |
+| ![Mesh Shape](http://t-poses.com/static/icons/mesh_shape.png) | Mesh Shape |
+| ![Too long](http://t-poses.com/static/icons/mesh_shape_triangle_material_data.png) | Mesh Shape Triangle Material Data |
+| ![Mipmap](http://t-poses.com/static/icons/mipmap.png) | Mipmap |
+| ![Object Pack](http://t-poses.com/static/icons/object_pack.png) | Object Pack |
+| ![Procedural Entity](http://t-poses.com/static/icons/procedural_entity.png) | Procedural Entity |
+| ![Soundpack](http://t-poses.com/static/icons/pck.png) | Soundpack 
+| ![Terrain Node Data](http://t-poses.com/static/icons/terrain_node_data.png) | Terrain Node Data |
+| ![Texture Map](http://t-poses.com/static/icons/texture_map.png) | Texture Map (Texture) |
+| ![Texture Set](http://t-poses.com/static/icons/texture_set.png) | Texture Set |
+| ![Texture Set](http://t-poses.com/static/icons/theatre_cinematic.png) | Theatre Cinematic/Theater Cinematic |
+| ![Universe](http://t-poses.com/static/icons/universe.png) | Universe |
+| ![Water Mesh](http://t-poses.com/static/icons/water_mesh.png) | Water Mesh |
+| ![World](http://t-poses.com/static/icons/world.png) | World |
 
 ## So you have made it
 There was quite a lot of information presented above. You can always refer to this page by selecting *More > Documentation* from the top menu. Not every aspect of Blacksmith was mentioned here. If that happened, this documentation would drone on even more.
