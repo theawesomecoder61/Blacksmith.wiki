@@ -193,6 +193,7 @@ Click the *Find* item from the top menu.
 
 ## Soundpack Browser
 Blacksmith has support for viewing the contents of a `pck` (soundpack) file. `pck` files are not located in `forge` files, rather in the *sounddata* folder (found on the root of each game).
+
 ![Soundpack Browser](http://t-poses.com/static/icons/soundpack-browser.png)
 
 ### How to access
