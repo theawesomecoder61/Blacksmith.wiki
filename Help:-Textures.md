@@ -5,7 +5,13 @@ This page serves to answer common questions about textures. Information provided
 Photoshop
 
 ## Odyssey
-Nothing yet.
+### NormalMaps
+| Channel | Extract Separately? | Information                                   |
+|---------|---------------------|-----------------------------------------------|
+| R       | N                   | \-                                            |
+| G       | N                   | \-                                            |
+| B       | N                   | if filled with black, fill instead with white |
+| A       | Y                   | Glossiness Map                                |
 
 ## Origins
 ### NormalMaps
@@ -34,4 +40,10 @@ Nothing yet.
 | A       | N                   | \-                              |
 
 ## Steep
-Nothing yet.
+### Mask1Maps
+| Channel | Extract Separately? | Information |
+|---------|---------------------|-------------|
+| R       | Y                   | Glossiness  |
+| G       | N                   | \-          |
+| B       | N                   | \-          |
+| A       | N                   | \-          |
