@@ -1,7 +1,14 @@
 # Help: Textures
-This page serves to answer common questions about textures for the supported games. Information provided by MediAsylum on the Blacksmith Discord server. He deserves all the credit!
+This page serves to answer common questions about textures. Information provided by MediAsylum on the Blacksmith Discord server. He deserves all the credit!
 
-## NormalMaps
+## Software
+Photoshop
+
+## Odyssey
+Nothing yet.
+
+## Origins
+### NormalMaps
 | Channel | Extract Separately? | Information                                   |
 |---------|---------------------|-----------------------------------------------|
 | R       | N                   | \-                                            |
@@ -9,7 +16,7 @@ This page serves to answer common questions about textures for the supported gam
 | B       | N                   | if filled with black, fill instead with white |
 | A       | Y                   | Glossiness Map                                |
 
-## Mask1Maps
+### Mask1Maps
 | Channel | Extract Separately? | Information |
 |---------|---------------------|-------------|
 | R       | ?                   | \?          |
@@ -18,7 +25,7 @@ This page serves to answer common questions about textures for the supported gam
 | A       | ?                   | \?          |
 
 
-## Mask2Maps
+### Mask2Maps
 | Channel | Extract Separately? | Information                     |
 |---------|---------------------|---------------------------------|
 | R       | Y                   | Dirt Map                        |
@@ -26,3 +33,5 @@ This page serves to answer common questions about textures for the supported gam
 | B       | Y                   | Dirt Map                        |
 | A       | N                   | \-                              |
 
+## Steep
+Nothing yet.
