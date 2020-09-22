@@ -1,4 +1,4 @@
-# Textures Help
+# Help: Textures
 This page serves to answer common questions about textures for the supported games. Information provided by MediAsylum on the Blacksmith Discord server. He deserves all the credit!
 
 ## NormalMaps
