@@ -1,8 +1,9 @@
 # Help: Textures
-This page serves to answer common questions about textures. Information provided by MediAsylum on the Blacksmith Discord server. He deserves all the credit!
+This page serves to answer common questions about textures. The information on this page serves as a rule-of-thumb, since shaders (namely skin shaders) use textures differently. Information provided by MediAsylum on the Blacksmith Discord server. He deserves all the credit!
 
-## Software
-Photoshop
+## Recommended Software
+- Photoshop
+- texconv
 
 ## Odyssey
 ### NormalMaps
